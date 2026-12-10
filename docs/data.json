@@ -1,7 +1,7 @@
 {
  "titulo": "Monitor de prima de riesgo de la zona euro",
- "actualizado": "2026-12-09T21:59+00:00",
- "ultimo_dato": "2026-10",
+ "actualizado": "2026-12-10T23:43+00:00",
+ "ultimo_dato": "2026-11",
  "unidad": "puntos básicos (pb) frente al Bund alemán a 10 años",
  "fuente": {
   "nombre": "Banco Central Europeo, ECB Data Portal (dataset IRS)",
@@ -30,17 +30,17 @@
    "etiqueta": "Crisis"
   }
  ],
- "lectura": "Francia es hoy el país con mayor prima de riesgo (147 pb frente al Bund). Aunque su nivel absoluto se considera tensión moderada, Francia está por encima del 99 % de los meses desde 2007: su riesgo relativo está en máximos. Tensión creciente en Francia: más de 50 pb de subida en tres meses.",
+ "lectura": "Francia es hoy el país con mayor prima de riesgo (152 pb frente al Bund). Aunque su nivel absoluto se considera tensión moderada, Francia está por encima del 99 % de los meses desde 2007: su riesgo relativo está en máximos. Tensión creciente en Francia: más de 50 pb de subida en tres meses.",
  "resumen": [
   {
    "codigo": "FR",
    "nombre": "Francia",
-   "fecha": "2026-10",
-   "rendimiento": 4.89,
-   "spread": 147.4,
-   "cambio_1m": 50.7,
-   "cambio_3m": 69.4,
-   "cambio_12m": 65.1,
+   "fecha": "2026-11",
+   "rendimiento": 4.81,
+   "spread": 151.7,
+   "cambio_1m": 4.3,
+   "cambio_3m": 70.2,
+   "cambio_12m": 73.4,
    "percentil": 99,
    "maximo": 154.0,
    "fecha_maximo": "2011-11",
@@ -54,13 +54,13 @@
   {
    "codigo": "IT",
    "nombre": "Italia",
-   "fecha": "2026-10",
-   "rendimiento": 4.68,
-   "spread": 126.4,
-   "cambio_1m": 37.5,
-   "cambio_3m": 45.3,
-   "cambio_12m": 43.9,
-   "percentil": 34,
+   "fecha": "2026-11",
+   "rendimiento": 4.5,
+   "spread": 120.4,
+   "cambio_1m": -6.0,
+   "cambio_3m": 40.3,
+   "cambio_12m": 40.2,
+   "percentil": 30,
    "maximo": 518.7,
    "fecha_maximo": "2011-11",
    "minimo": 21.0,
@@ -73,13 +73,13 @@
   {
    "codigo": "GR",
    "nombre": "Grecia",
-   "fecha": "2026-10",
-   "rendimiento": 4.41,
-   "spread": 99.4,
-   "cambio_1m": 24.7,
-   "cambio_3m": 27.4,
-   "cambio_12m": 31.1,
-   "percentil": 19,
+   "fecha": "2026-11",
+   "rendimiento": 4.19,
+   "spread": 89.7,
+   "cambio_1m": -9.7,
+   "cambio_3m": 21.2,
+   "cambio_12m": 25.4,
+   "percentil": 18,
    "maximo": 2739.0,
    "fecha_maximo": "2012-02",
    "minimo": 23.0,
@@ -92,13 +92,13 @@
   {
    "codigo": "ES",
    "nombre": "España",
-   "fecha": "2026-10",
-   "rendimiento": 4.07,
-   "spread": 65.0,
-   "cambio_1m": 18.8,
-   "cambio_3m": 18.6,
-   "cambio_12m": 12.0,
-   "percentil": 18,
+   "fecha": "2026-11",
+   "rendimiento": 3.89,
+   "spread": 59.5,
+   "cambio_1m": -5.5,
+   "cambio_3m": 14.5,
+   "cambio_12m": 7.9,
+   "percentil": 17,
    "maximo": 555.4,
    "fecha_maximo": "2012-07",
    "minimo": 5.3,
@@ -111,13 +111,13 @@
   {
    "codigo": "PT",
    "nombre": "Portugal",
-   "fecha": "2026-10",
-   "rendimiento": 3.92,
-   "spread": 50.1,
-   "cambio_1m": 12.8,
-   "cambio_3m": 12.8,
-   "cambio_12m": 9.7,
-   "percentil": 15,
+   "fecha": "2026-11",
+   "rendimiento": 3.74,
+   "spread": 44.6,
+   "cambio_1m": -5.5,
+   "cambio_3m": 9.4,
+   "cambio_12m": 7.8,
+   "percentil": 12,
    "maximo": 1202.9,
    "fecha_maximo": "2012-01",
    "minimo": 13.9,
@@ -129,8 +129,8 @@
   }
  ],
  "fragmentacion": {
-  "valor": 97.7,
-  "cambio_12m": 32.4,
+  "valor": 93.2,
+  "cambio_12m": 30.9,
   "nivel": "bajo",
   "etiqueta": "Riesgo bajo"
  },
@@ -373,7 +373,8 @@
    "2026-07",
    "2026-08",
    "2026-09",
-   "2026-10"
+   "2026-10",
+   "2026-11"
   ],
   "bund": [
    4.02,
@@ -613,7 +614,8 @@
    3.07,
    3.19,
    3.47,
-   3.42
+   3.42,
+   3.29
   ],
   "spreads": {
    "IT": [
@@ -854,7 +856,8 @@
     81.1,
     80.1,
     88.9,
-    126.4
+    126.4,
+    120.4
    ],
    "FR": [
     5.0,
@@ -1094,7 +1097,8 @@
     78.0,
     81.5,
     96.7,
-    147.4
+    147.4,
+    151.7
    ],
    "ES": [
     5.3,
@@ -1334,7 +1338,8 @@
     46.4,
     45.0,
     46.2,
-    65.0
+    65.0,
+    59.5
    ],
    "PT": [
     15.9,
@@ -1574,7 +1579,8 @@
     37.3,
     35.2,
     37.3,
-    50.1
+    50.1,
+    44.6
    ],
    "GR": [
     26.0,
@@ -1814,7 +1820,8 @@
     72.0,
     68.5,
     74.7,
-    99.4
+    99.4,
+    89.7
    ]
   },
   "fragmentacion": [
@@ -2055,7 +2062,8 @@
    63.0,
    62.1,
    68.8,
-   97.7
+   97.7,
+   93.2
   ]
  }
 }
